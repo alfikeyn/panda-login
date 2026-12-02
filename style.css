@@ -1,0 +1,29 @@
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#2b2b40;font-family:sans-serif}
+.scene{position:relative;width:340px;height:560px}
+.rainbow{position:absolute;left:20px;top:120px;width:300px;height:430px;border-radius:26px;padding:6px;z-index:2;
+ background:conic-gradient(from var(--a),#ff0040,#ff9900,#ffee00,#00ff66,#00ccff,#4060ff,#a020ff,#ff00cc,#ff0040);
+ animation:spin 2.5s linear infinite}
+.rainbow::after{content:"";position:absolute;inset:0;border-radius:26px;background:inherit;filter:blur(14px);z-index:-1}
+@keyframes spin{to{--a:360deg}}
+.card{width:100%;height:100%;border-radius:20px;background:#14141c;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:60px 28px 28px}
+.card input{height:48px;border-radius:12px;border:2px solid #333;background:#1d1d28;color:#fff;font-size:18px;padding:0 16px;outline:none;text-align:right}
+.card input::placeholder{color:#8a8aa0}
+/* half head behind the box */
+.panda-head{position:absolute;left:70px;top:0;width:200px;height:200px;z-index:1}
+.ear{position:absolute;top:0;width:62px;height:62px;border-radius:50%;background:#111;box-shadow:0 0 0 2px #000}
+.ear.l{left:2px}.ear.r{right:2px}
+.face{position:absolute;left:0;top:28px;width:200px;height:165px;border-radius:50%;background:#fff}
+.patch{position:absolute;top:42px;width:48px;height:62px;border-radius:50%;background:#111}
+.patch.l{left:30px;transform:rotate(25deg)}.patch.r{right:30px;transform:rotate(-25deg)}
+.patch i{position:absolute;top:17px;left:17px;width:15px;height:15px;border-radius:50%;background:#fff}
+.nose{position:absolute;left:80px;top:100px;width:40px;height:26px;border-radius:50% 50% 60% 60%;background:#111}
+.mouth{position:absolute;left:78px;top:127px;width:44px;height:20px;border-bottom:4px solid #111;border-radius:0 0 50% 50%}
+/* round paws gripping the sides */
+.paw{position:absolute;top:185px;width:78px;height:78px;border-radius:50%;background:#111;z-index:3;box-shadow:0 0 0 2px #000}
+.paw.l{left:-19px}.paw.r{right:-19px}
+.paw b{position:absolute;left:25px;top:34px;width:28px;height:24px;border-radius:50% 50% 55% 55%;background:#3a3a48}
+.paw s{position:absolute;top:14px;width:12px;height:14px;border-radius:50%;background:#3a3a48}
+.paw s:nth-of-type(1){left:14px}.paw s:nth-of-type(2){left:33px;top:9px}.paw s:nth-of-type(3){left:52px}
+.login{height:50px;border:none;border-radius:12px;color:#fff;font-size:19px;font-weight:bold;cursor:pointer;background:linear-gradient(90deg,#ff0040,#ff9900,#00cc66,#00ccff,#a020ff);margin-top:6px}
