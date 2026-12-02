@@ -12,6 +12,8 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
 .card input::placeholder{color:#8a8aa0}
 /* half head behind the box */
 .panda-head{position:absolute;left:70px;top:0;width:200px;height:200px;z-index:1}
+.panda-head.shake{animation:shake 1s ease-in-out;transform-origin:50% 100%}
+@keyframes shake{0%,100%{transform:rotate(0)}15%{transform:rotate(-14deg)}35%{transform:rotate(14deg)}55%{transform:rotate(-14deg)}75%{transform:rotate(10deg)}90%{transform:rotate(-4deg)}}
 .ear{position:absolute;top:0;width:62px;height:62px;border-radius:50%;background:#111;box-shadow:0 0 0 2px #000}
 .ear.l{left:2px}.ear.r{right:2px}
 .face{position:absolute;left:0;top:28px;width:200px;height:165px;border-radius:50%;background:#fff}
